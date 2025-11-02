@@ -2,6 +2,10 @@
 
 一个为 AgentX 平台设计的网页搜索 MCP（Model Context Protocol）服务器，提供强大的网页搜索和内容抓取功能。
 
+<a href="https://glama.ai/mcp/servers/@Mantraa-Zzz/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Mantraa-Zzz/mcp/badge" alt="Web Search Server MCP server" />
+</a>
+
 ## 🚀 功能特性
 
 - **网页搜索**: 使用 Google Custom Search API 进行互联网搜索
